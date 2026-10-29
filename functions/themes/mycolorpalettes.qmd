@@ -1,0 +1,32 @@
+---
+title: "Colors"
+author:
+  name: Pedro Jordano
+  affiliation: 
+    name: Estación Biológica de Doñana, CSIC and Dept. Biol. Vegetal y Ecología, Universidad de Sevilla
+toc: false
+orcid: 0000-0003-2142-9116
+email: jordano@ebd.csic.es
+city: Sevilla
+url: pjordanolab.ebd.csic.es
+date: "2023-11-20"
+output: pdf_document
+editor: visual
+---
+
+## My palettes
+
+```{r}
+library(RColorBrewer)
+library(paletteer)
+#|> 
+  scale_fill_manual(values= c("#944354", "#FFD2A6", "#1FB8CD","#2F565E")) +
+  scale_fill_manual(values= c("#5F5F5F", "#99883E", "#ABA488","#CEC577")) +
+  scale_fill_manual(values=c("#00325B", "#5878A8", "#8EACDF", "#C6E4FF")) +
+  scale_fill_brewer(palette = "Set5") +
+    
+c("#bef7ff", "#b2e7f5", "#a6d8eb", "#99c9e1", "#8dbad7", "#81abcd", "#759dc3", "#698fba", "#5c81b0", "#5073a6", "#43669d", "#355993", "#254c8a")
+ paletteer_c("ggthemes::Blue", 30)
+  display.brewer.all(type="div")
+  
+```
